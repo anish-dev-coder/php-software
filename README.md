@@ -1,0 +1,11 @@
+=> This is basic PHP Project
+=> Not focus on Responsive
+=> Most focus on CURD functionality
+=> Best practice in PHP/HTML/MYSQL
+=> Besic CRUD operation perform
+=> Provide source code with database file
+=> Proper explained by comment
+=> Besic understanding how to work with php/mysql
+=> Provide basic validation and you can add new validation
+=> You can change and modify this product
+=> You can replace id by (RollNo,employeeID,etc) at Unique

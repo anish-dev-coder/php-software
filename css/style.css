@@ -1,0 +1,154 @@
+/* @font-face {
+    font-family: ;
+    src: url();
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    /* border: none; */
+    text-transform: capitalize;
+    text-decoration: none;
+    transition: all .2s linear;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body {
+    background-image: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    width: 100%;
+    height: 100vh;
+}
+
+.center {
+    /* position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+    display: flex;
+    gap: 2rem;
+    margin: 2rem;
+}
+
+.center form {
+    width: 100%;
+    background: #fff;
+    border-radius: .5rem;
+    padding: 1rem;
+    box-shadow: 0 1rem 1.5rem rgba(0, 0, 0, .1);
+}
+
+.center form h2 {
+    text-align: center;
+    color: #333;
+    padding-bottom: 1rem;
+    font-size: 2.5rem;
+    border-bottom: .3rem solid #764ba2;
+    margin-bottom: .5rem;
+}
+
+.center form .fields {
+    margin-top: .5rem;
+    border-radius: .5rem;
+    width: 100%;
+}
+
+.center form .row {
+    display: flex;
+    gap: 1rem;
+}
+
+.center form .fields label {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #764ba2;
+    padding: 0 .5rem;
+}
+
+.center form .fields input,
+.center form .fields select,
+.center form .fields textarea {
+    width: 100%;
+    border: .2rem solid rgba(0, 0, 0, .3);
+    padding: .6rem;
+    border-radius: .5rem;
+    margin-top: .5rem;
+    color: #222;
+    font-weight: 600;
+    font-size: 1.5rem;
+    text-transform: none;
+}
+
+.center form .fields input:focus,
+.center form .fields select:focus,
+.center form .fields textarea:focus {
+    border-color: #764ba2;
+}
+
+.center form .fields textarea {
+    resize: none;
+}
+
+.center form .fields input[type="radio"],
+.center form .fields input[type="checkbox"] {
+    width: 5%;
+
+}
+
+.center form .fields span,
+::placeholder {
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.btn {
+    width: 16%;
+    margin: 1rem;
+    border-radius: .5rem;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    padding: .6rem;
+    outline: none;
+    border: none;
+}
+
+.message p {
+    color: red;
+    background: #f005;
+    padding: .6rem;
+    text-align: center;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    border-radius: .5rem;
+}
+
+.center .display {
+    width: 100%;
+    padding: .5rem;
+    border: none;
+    border-radius: .5rem;
+    /* box-shadow: 0 1rem 1.5rem rgba(0, 0, 0, .1); */
+}
+
+.center tr th,
+td {
+    padding: .6rem;
+    font-size: 1.4rem;
+    border-color: #333;
+    text-align: center;
+}
+
+.center tr th {
+    background: #333;
+    color: #fff;
+}
